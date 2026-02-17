@@ -25,3 +25,4 @@ To run the program, navigate to the folder in command line and use the following
 python BreastCancer.py
 ```
 I've also included a pretrained model. To test your own image or one of the samples using it, paste the image in the folder with the `.py` file and rename it as `my_image.jpg`, then during execution choose to test your own image by following the on screen commands
+# Cancer-detection-using-CNN
